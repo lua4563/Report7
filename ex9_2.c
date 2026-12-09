@@ -8,7 +8,7 @@ int main(void) {
 	for (i = 0; i < size; i++) {
 		printf("3%d ", list[i]);
 	}
-	printf("\n<<<<<<<<<< 선택 정렬 수행 >>>>>>>>>>\n");
+	printf("\n<<<<<<<<<< 버블 정렬 수행 >>>>>>>>>>\n");
 	bubbleSort(list, size);
 	
 	getchar(); return 0;
